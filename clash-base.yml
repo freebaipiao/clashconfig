@@ -135,11 +135,12 @@ dns:
     - "+.cloudflare.com"
     - "+.paypal.com"
   default-nameserver:
-    - "223.6.6.6"
-    - "223.5.5.5"
+    - "8.8.8.8"
+    - "117.50.10.10"
     - "119.29.29.29"
+    - "114.114.114.114"
+    - "223.5.5.5"
   nameserver:
-    - "https://dns.cloudflare.com/dns-query"
     - "https://doh.pub/dns-query"
     - "https://dns.alidns.com/dns-query"
   nameserver-policy:
@@ -170,6 +171,9 @@ dns:
       - "+.google.com"
       - "+.google"
   fallback:
+    - "https://jp-kix.doh.sb/dns-query"
+    - "https://doh.applied-privacy.net/query"
+    - "https://dns.mullvad.net/dns-query"
     - "https://dns.google/dns-query"
     - "https://dns.cloudflare.com/dns-query"
   proxy-server-nameserver:
@@ -177,6 +181,7 @@ dns:
     - "https://doh.pub/dns-query"
     - "https://dns.alidns.com/dns-query"
   direct-nameserver:
+    - "https://jp-kix.doh.sb/dns-query"
     - "https://doh.pub/dns-query"
     - "https://dns.alidns.com/dns-query"
 

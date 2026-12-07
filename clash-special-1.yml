@@ -137,20 +137,25 @@ dns:
     - "+.cloudflare.com"
     - "+.paypal.com"
   default-nameserver:
-    - "223.6.6.6"
-    - "223.5.5.5"
+    - "8.8.8.8"
+    - "117.50.10.10"
     - "119.29.29.29"
+    - "114.114.114.114"
+    - "223.5.5.5"
   nameserver:
-    - "https://dns.cloudflare.com/dns-query"
     - "https://doh.pub/dns-query"
     - "https://dns.alidns.com/dns-query"
   nameserver-policy:
     # 机场节点域名使用指定 DoH 解析
-    'iepl.ktmcn.net,gtm1.ktmwan.net,ahyhk.ktmhyld.com,jp1.ktmhyld.com,abus1.ktmhyld.com,jp1.ktmhywan.net,hk1.ktmhywan.net,sg1.ktmhywan.net,i5f2e.fhk.ktmhywan.net':
-      - "https://api.edgequery.cc:40443/dns-query"
-      - "https://117.147.231.222:8443/dns-query"
-      - "https://111.31.95.15:8443/dns-query"
-      - "https://api.edgequery.net:40443/dns-query"
+    "iepl.ktmcn.net": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "gtm1.ktmwan.net": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "ahyhk.ktmhyld.com": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "jp1.ktmhyld.com": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "abus1.ktmhyld.com": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "jp1.ktmhywan.net": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "hk1.ktmhywan.net": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "sg1.ktmhywan.net": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
+    "i5f2e.fhk.ktmhywan.net": ["https://api.edgequery.cc:40443/dns-query", "https://117.147.231.222:8443/dns-query", "https://111.31.95.15:8443/dns-query", "https://api.edgequery.net:40443/dns-query"]
     # FCM: 仅 FCM 域名走自建静态 DoH，其余域名仍按下方策略 / nameserver / fallback 解析
     "mtalk.google.com": "https://fcm-static-doh.jwcc.workers.dev/dns-query"
     "mtalk4.google.com": "https://fcm-static-doh.jwcc.workers.dev/dns-query"
@@ -178,9 +183,13 @@ dns:
       - "+.google.com"
       - "+.google"
   fallback:
+    - "https://jp-kix.doh.sb/dns-query"
+    - "https://doh.applied-privacy.net/query"
+    - "https://dns.mullvad.net/dns-query"
     - "https://dns.google/dns-query"
     - "https://dns.cloudflare.com/dns-query"
   direct-nameserver:
+    - "https://jp-kix.doh.sb/dns-query"
     - "https://doh.pub/dns-query"
     - "https://dns.alidns.com/dns-query"
 
