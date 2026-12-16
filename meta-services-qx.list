@@ -1,0 +1,49 @@
+# Meta 旗下核心服务，由 Quantumult X 的 filter_remote 强制指向 🌐 Meta 策略
+
+host-suffix, meta.com
+host-suffix, atmeta.com
+host-suffix, meta.ai
+host-suffix, metaaiusercontent.com
+host-suffix, metaaivm.com
+host-suffix, ecto1usercontent.com
+host-suffix, muse.ai
+host-suffix, muse.io
+host-suffix, museai.com
+host, meta-agents-apps.workers.dev
+
+host-suffix, facebook.com
+host-suffix, facebook.net
+host-suffix, fb.com
+host-suffix, fb.me
+host-suffix, fb.watch
+host-suffix, fb.gg
+host-suffix, fbcdn.com
+host-suffix, fbcdn.net
+host, fbcdn-a.akamaihd.net
+host-suffix, fbsbx.com
+host-suffix, fbsbx.net
+host-suffix, tfbnw.net
+host-suffix, fburl.com
+host-suffix, fbwat.ch
+host-suffix, fbthirdpartypixel.com
+host-suffix, fbthirdpartypixel.net
+host-suffix, instagram.com
+host-suffix, instagr.am
+host-suffix, cdninstagram.com
+host-suffix, ig.me
+host-suffix, igcdn.com
+host-suffix, igtv.com
+
+host-suffix, whatsapp.com
+host-suffix, whatsapp.net
+host-suffix, whatsapp.biz
+host-suffix, wa.me
+host-suffix, messenger.com
+host-suffix, fbmessenger.com
+host-suffix, m.me
+host-suffix, threads.com
+host-suffix, threads.net
+host-suffix, workplace.com
+host-suffix, oculus.com
+host-suffix, ocul.us
+host-suffix, oculuscdn.com

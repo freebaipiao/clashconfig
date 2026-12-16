@@ -1,0 +1,53 @@
+# Meta 旗下核心服务，包含共享账号、Facebook、Instagram、WhatsApp、Messenger、Threads、Oculus 和 Meta AI / Muse
+# 规则放在其他分组之前，避免 auth.meta.com 等共享域名先命中 AI 或默认策略
+
+# Meta 账号、公司站点与 AI / Muse
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,muse.io
+DOMAIN-SUFFIX,museai.com
+DOMAIN,meta-agents-apps.workers.dev
+
+# Facebook、Instagram 与静态资源
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN,fbcdn-a.akamaihd.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,tfbnw.net
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbwat.ch
+DOMAIN-SUFFIX,fbthirdpartypixel.com
+DOMAIN-SUFFIX,fbthirdpartypixel.net
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,igcdn.com
+DOMAIN-SUFFIX,igtv.com
+
+# 即时通讯与其他 Meta 服务
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,workplace.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,oculuscdn.com
